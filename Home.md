@@ -1,3 +1,3 @@
-Welcome to the ieeepes wiki!
+Welcome to Chennam's personal website.
 
-Hi 
+Hi thank you very much for visiting my website
